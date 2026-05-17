@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LAST SHANS ROLE PLAY</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:black;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      overflow:hidden;
+    }
+
+    /* ROLE PLAY */
+
+    .roleplay{
+      font-size:18px;
+      font-weight:bold;
+      margin-bottom:8px;
+      letter-spacing:3px;
+
+      background:linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet,
+        red
+      );
+
+      background-size:400%;
+
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+
+      animation:rgbText 10s linear infinite;
+    }
+
+    /* TITLE */
+
+    .title{
+      font-size:30px;
+      font-weight:bold;
+      letter-spacing:4px;
+      margin-bottom:30px;
+
+      background:linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet,
+        red
+      );
+
+      background-size:400%;
+
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+
+      animation:rgbText 8s linear infinite;
+    }
+
+    @keyframes rgbText{
+      100%{
+        background-position:400%;
+      }
+    }
+
+    /* IMAGE */
+
+    .card{
+      position:relative;
+
+      width:200px;
+      height:200px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      border-radius:50%;
+    }
+
+    /* RGB BORDER */
+
+    .card::before{
+      content:"";
+      position:absolute;
+
+      width:215px;
+      height:215px;
+
+      border-radius:50%;
+
+      background:conic-gradient(
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet,
+        red
+      );
+
+      animation:spin 2s linear infinite;
+
+      filter:blur(6px);
+    }
+
+    .card::after{
+      content:"";
+      position:absolute;
+
+      width:188px;
+      height:188px;
+
+      background:black;
+      border-radius:50%;
+    }
+
+    .profile-img{
+      width:178px;
+      height:178px;
+
+      border-radius:50%;
+      object-fit:cover;
+
+      position:relative;
+      z-index:2;
+    }
+
+    @keyframes spin{
+      100%{
+        transform:rotate(360deg);
+      }
+    }
+
+    /* SOCIALS */
+
+    .socials{
+      display:flex;
+      gap:12px;
+      margin-top:28px;
+    }
+
+    .socials a{
+      width:40px;
+      height:40px;
+
+      border-radius:50%;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-decoration:none;
+      color:white;
+
+      font-size:16px;
+
+      position:relative;
+      overflow:hidden;
+
+      transition:0.3s;
+    }
+
+    /* RGB ICONS */
+
+    .socials a::before{
+      content:"";
+      position:absolute;
+      inset:-3px;
+
+      background:conic-gradient(
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet,
+        red
+      );
+
+      animation:spin 2s linear infinite;
+    }
+
+    .socials a::after{
+      content:"";
+      position:absolute;
+      inset:2px;
+
+      background:black;
+      border-radius:50%;
+      z-index:1;
+    }
+
+    .socials i{
+      position:relative;
+      z-index:2;
+    }
+
+    .socials a:hover{
+      transform:scale(1.15);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ROLE PLAY -->
+  <div class="roleplay">ROLE PLAY</div>
+
+  <!-- TITLE -->
+  <div class="title">LAST_SHANS_RP</div>
+
+  <!-- IMAGE -->
+  <div class="card">
+
+    <!-- BMW M5 -->
+    <img
+    src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1200&auto=format&fit=crop"
+    class="profile-img">
+
+  </div>
+
+  <!-- SOCIALS -->
+  <div class="socials">
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/aw.cster?igsh=MXA3dXNxYTBmY2NxYw=="
+    target="_blank">
+
+      <i class="fa-brands fa-instagram"></i>
+
+    </a>
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@user3952390747682?_r=1&_t=ZS-95G3eNxLFbw"
+    target="_blank">
+
+      <i class="fa-brands fa-tiktok"></i>
+
+    </a>
+
+    <!-- Discord -->
+    <a href="https://discord.gg/mjhdwvR4n"
+    target="_blank">
+
+      <i class="fa-brands fa-discord"></i>
+
+    </a>
+
+  </div>
+
+</body>
+</html>
